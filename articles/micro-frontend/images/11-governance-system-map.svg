@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 368" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 总标题 -->
+  <text x="400" y="30" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">微前端治理体系：五个抓手，两方责任</text>
+  <text x="400" y="52" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">平台团队守基座与规范，业务团队守子应用质量；五个抓手是两方共建的机制</text>
+
+  <!-- 平台团队（蓝） -->
+  <rect x="40" y="68" width="340" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="210" y="86" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">平台团队 · 守基座与规范</text>
+  <text x="210" y="108" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">基座稳定 · 准入 checklist · 注册表 · 发布通道</text>
+
+  <!-- 业务团队（琥珀） -->
+  <rect x="420" y="68" width="340" height="56" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="0.5"/>
+  <text x="590" y="86" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#633806">业务团队 · 守子应用质量</text>
+  <text x="590" y="108" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#854F0B">契约合规 · 可灰度 · 可回滚</text>
+
+  <!-- 承接说明 -->
+  <text x="400" y="137" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">两方共建以下五类治理抓手</text>
+
+  <!-- 抓手一：接入规范（蓝） -->
+  <rect x="40" y="148" width="150" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="115" y="166" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">接入规范</text>
+  <text x="115" y="188" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">四类准入 checklist</text>
+
+  <!-- 抓手二：注册表（紫） -->
+  <rect x="230" y="148" width="150" height="56" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="305" y="166" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#3C3489">注册表</text>
+  <text x="305" y="188" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#534AB7">主子映射唯一事实源</text>
+
+  <!-- 抓手三：发布与灰度（绿） -->
+  <rect x="420" y="148" width="150" height="56" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="495" y="166" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#085041">发布与灰度</text>
+  <text x="495" y="188" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0F6E56">版本化产物 · 切指针</text>
+
+  <!-- 抓手四：异常降级（红橙） -->
+  <rect x="610" y="148" width="150" height="56" rx="8" fill="#FAECE7" stroke="#D85A30" stroke-width="0.5"/>
+  <text x="685" y="166" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#993C1D">异常降级</text>
+  <text x="685" y="188" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#D85A30">探活 · 自动摘除</text>
+
+  <!-- 抓手五：监控归因（蓝，横跨） -->
+  <rect x="40" y="228" width="720" height="56" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="400" y="248" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">监控归因（贯穿上链全部环节）</text>
+  <text x="400" y="270" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">加载成功率 · JS 错误归因 · 性能基线 —— 告警必须定位到「子应用 + 版本」</text>
+
+  <!-- 结论条 -->
+  <rect x="40" y="304" width="720" height="44" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="400" y="326" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#2C2C2A">治理的本质：把「应用拆分」的自由度，收敛成「平台规范」的约束力</text>
+</svg>
