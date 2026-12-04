@@ -1,0 +1,36 @@
+<svg viewBox="0 0 800 372" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="400" y="30" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">微前端测试分层：越往上越接近真实组合，也越贵</text>
+  <text x="400" y="52" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">底座是各子应用自己的测试，塔尖才是真实主子组合——分层是分工，不是取舍</text>
+
+  <!-- 左侧方向标注 -->
+  <text x="200" y="110" text-anchor="end" dominant-baseline="central" font-size="11" fill="#5F5E5A">真实度 ↑</text>
+  <text x="200" y="128" text-anchor="end" dominant-baseline="central" font-size="11" fill="#5F5E5A">成本 ↑</text>
+
+  <!-- 塔尖：E2E（蓝） -->
+  <rect x="220" y="76" width="360" height="68" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="240" y="94" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">E2E 全链路测试</text>
+  <text x="240" y="110" text-anchor="start" dominant-baseline="central" font-size="11" fill="#0C447C">目标：关键业务路径端到端跑通</text>
+  <text x="240" y="126" text-anchor="start" dominant-baseline="central" font-size="11" fill="#0C447C">成本：最高 · 用例最少 · 最慢</text>
+
+  <!-- 中层：集成测试（紫） -->
+  <rect x="130" y="164" width="540" height="68" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="150" y="182" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="500" fill="#3C3489">集成测试（主子契约与切换链路）</text>
+  <text x="150" y="198" text-anchor="start" dominant-baseline="central" font-size="11" fill="#3C3489">目标：验证主 + 子组合后的真实协作</text>
+  <text x="150" y="214" text-anchor="start" dominant-baseline="central" font-size="11" fill="#3C3489">成本：中等 · 覆盖契约 · 切换 · 通信</text>
+
+  <!-- 底座：独立测试（绿） -->
+  <rect x="40" y="252" width="720" height="68" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="58" y="270" text-anchor="start" dominant-baseline="central" font-size="12" font-weight="500" fill="#085041">独立测试（子应用内单测 / 组件测试）</text>
+  <text x="58" y="286" text-anchor="start" dominant-baseline="central" font-size="11" fill="#085041">目标：每个应用自身的业务正确性</text>
+  <text x="58" y="302" text-anchor="start" dominant-baseline="central" font-size="11" fill="#085041">成本：最低 · 用例最多 · 可并行 · 沿用原有体系</text>
+
+  <!-- 底部提醒 -->
+  <text x="400" y="342" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">能下沉到独立测试的用例别往上堆；E2E 只留「非真实组合测不出来」的关键路径</text>
+</svg>
