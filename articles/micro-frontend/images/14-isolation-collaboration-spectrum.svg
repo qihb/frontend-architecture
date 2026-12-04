@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 236" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 总标题 -->
+  <text x="400" y="30" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">隔离 ↔ 协作的连续光谱：所有方案都只是线上的一个坐标点</text>
+  <text x="400" y="52" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">横轴即「边界画在哪里」：越往左隔离越硬、协作越贵；越往右协作越顺、隔离越薄</text>
+
+  <!-- 方向标注 -->
+  <text x="40" y="84" text-anchor="start" dominant-baseline="central" font-size="11" fill="#185FA5">◀ 隔离更强：进程 / 上下文硬边界</text>
+  <text x="760" y="84" text-anchor="end" dominant-baseline="central" font-size="11" fill="#185FA5">协作更顺：同上下文模块共享 ▶</text>
+
+  <!-- 方向轴 -->
+  <path d="M60 104 L740 104" fill="none" stroke="#5F5E5A" stroke-width="1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+
+  <!-- 光谱条：六段连续（蓝 = 路线/方案） -->
+  <rect x="40" y="124" width="720" height="68" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <path d="M160 124 L160 192" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+  <path d="M280 124 L280 192" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+  <path d="M400 124 L400 192" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+  <path d="M520 124 L520 192" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+  <path d="M640 124 L640 192" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+
+  <text x="100" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">iframe</text>
+  <text x="100" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">独立进程 · 硬边界</text>
+  <text x="100" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">隔离最强，协作最贵</text>
+
+  <text x="220" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">wujie</text>
+  <text x="220" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">iframe 沙箱 · 同页</text>
+  <text x="220" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">强隔离 + 同页协作</text>
+
+  <text x="340" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">micro-app</text>
+  <text x="340" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">元素壳 · 沙箱</text>
+  <text x="340" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">低侵入，组件化嵌入</text>
+
+  <text x="460" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">qiankun</text>
+  <text x="460" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">Proxy 沙箱 · 编排</text>
+  <text x="460" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">软隔离，生态最成熟</text>
+
+  <text x="580" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">Web Components</text>
+  <text x="580" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">Shadow DOM 样式</text>
+  <text x="580" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">只隔样式，不隔 JS</text>
+
+  <text x="700" y="146" text-anchor="middle" dominant-baseline="central" font-size="12" font-weight="500" fill="#0C447C">Module Federation</text>
+  <text x="700" y="164" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0C447C">远程模块 · 共享</text>
+  <text x="700" y="182" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">零隔离，协作最顺</text>
+
+  <!-- 底部提醒 -->
+  <text x="400" y="210" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">服务端组合不在这条线上：它把边界挪到服务端，用一次拼装换首屏与 SEO（番外篇三）</text>
+</svg>
