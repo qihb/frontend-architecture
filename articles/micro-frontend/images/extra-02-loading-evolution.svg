@@ -1,0 +1,53 @@
+<svg viewBox="0 0 800 468" width="100%" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 总标题 -->
+  <text x="400" y="30" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#2C2C2A">加载方式的两代：从「加载一个模块」到「加载一个应用」</text>
+  <text x="400" y="52" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#5F5E5A">左边只解决 JS 模块寻址，右边把 HTML / CSS / JS 一起自描述——这就是接入成本的分水岭</text>
+
+  <!-- 左面板：SystemJS + import maps（蓝） -->
+  <rect x="40" y="68" width="340" height="316" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="210" y="94" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#0C447C">路线一 · SystemJS + import maps</text>
+  <text x="210" y="116" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#185FA5">只加载 JS 模块，靠裸模块名寻址</text>
+  <path d="M56 132 L364 132" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+
+  <rect x="60" y="148" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="210" y="168" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">① import map：裸模块名 → 产物真实地址</text>
+  <path d="M210 189 L210 199" fill="none" stroke="#185FA5" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="60" y="200" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="210" y="220" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">② System.import('app-react') 拉取并执行</text>
+  <path d="M210 241 L210 251" fill="none" stroke="#185FA5" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="60" y="252" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="210" y="272" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">③ 模块挂载：只有 JS，没有 HTML 入口</text>
+  <path d="M56 306 L364 306" fill="none" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="60" y="326" text-anchor="start" dominant-baseline="central" font-size="11" fill="#0C447C">✓ 模块级加载，天然支持依赖版本映射</text>
+  <text x="60" y="348" text-anchor="start" dominant-baseline="central" font-size="11" fill="#0C447C">✓ 与原生 ESM / Vite 生态方向一致</text>
+  <text x="60" y="370" text-anchor="start" dominant-baseline="central" font-size="11" fill="#993C1D">△ CSS / HTML / publicPath 需自行约定</text>
+
+  <!-- 右面板：HTML Entry（绿） -->
+  <rect x="420" y="68" width="340" height="316" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="590" y="94" text-anchor="middle" dominant-baseline="central" font-size="14" font-weight="500" fill="#085041">路线二 · HTML Entry 资产自描述</text>
+  <text x="590" y="116" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#0F6E56">以 HTML 为入口，一次性解析全部资产</text>
+  <path d="M436 132 L744 132" fill="none" stroke="#0F6E56" stroke-width="0.5"/>
+
+  <rect x="440" y="148" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="590" y="168" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">① 请求子应用 HTML 入口（//host/）</text>
+  <path d="M590 189 L590 199" fill="none" stroke="#0F6E56" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="440" y="200" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="590" y="220" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">② 解析 link / style / script 三类资产</text>
+  <path d="M590 241 L590 251" fill="none" stroke="#0F6E56" stroke-width="1" marker-end="url(#arrow)"/>
+  <rect x="440" y="252" width="300" height="40" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="590" y="272" text-anchor="middle" dominant-baseline="central" font-size="11" fill="#2C2C2A">③ 改写 publicPath 相对地址后注入执行</text>
+  <path d="M436 306 L744 306" fill="none" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="440" y="326" text-anchor="start" dominant-baseline="central" font-size="11" fill="#085041">✓ 一个入口带齐 DOM / CSS / JS</text>
+  <text x="440" y="348" text-anchor="start" dominant-baseline="central" font-size="11" fill="#085041">✓ 构建产物自包含，接入更像接一个应用</text>
+  <text x="440" y="370" text-anchor="start" dominant-baseline="central" font-size="11" fill="#993C1D">△ 仍受生命周期 / 跨域 / 部署目录约束</text>
+
+  <!-- 底部结论条（灰） -->
+  <rect x="40" y="404" width="720" height="44" rx="8" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="0.5"/>
+  <text x="400" y="426" text-anchor="middle" dominant-baseline="central" font-size="12" fill="#2C2C2A">加载方式决定接入成本：模块加载要求子应用「配合打包」，HTML Entry 让产物「自描述」</text>
+</svg>
