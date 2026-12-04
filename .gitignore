@@ -42,6 +42,7 @@ Thumbs.db
 
 # AI 工具配置
 .trae/
+.workbuddy-ai/
 
 # 文档审校记录
 docs/

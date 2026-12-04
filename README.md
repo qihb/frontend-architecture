@@ -34,16 +34,16 @@
 - [第八篇：微前端通信机制全攻略](articles/micro-frontend/08-communication.md)
 - [第九篇：样式隔离与资源管理](articles/micro-frontend/09-style-isolation-and-resource-management.md)
 - [第十篇：微前端性能优化实战](articles/micro-frontend/10-performance-optimization.md)
-- 第十一篇：微前端治理与发布体系——从接入规范到灰度回滚（未完成）
-- 第十二篇：微前端测试与联调策略——主子应用如何稳定协作（未完成）
+- [第十一篇：微前端治理与发布体系——从接入规范到灰度回滚](articles/micro-frontend/11-governance-and-release.md)
+- [第十二篇：微前端测试与联调策略——主子应用如何稳定协作](articles/micro-frontend/12-testing-and-integration.md)
 - [第十三篇：微前端与 Monorepo——如何协同管理大型项目](articles/micro-frontend/13-monorepo-collaboration.md)
-- 第十四篇：微前端落地总结与架构决策（未完成）
+- [第十四篇：微前端落地总结与架构决策](articles/micro-frontend/14-architecture-decision.md)
 
 **番外篇（5 篇）**
 
 - [番外篇一：iframe 真的是微前端吗？为什么很多团队最后还是选了它](articles/micro-frontend/extra-01-iframe.md)
-- 番外篇二：从 JS Bundle 到 Single-SPA，微前端运行时方案是怎么演进的（未完成）
-- 番外篇三：Web Components 与服务端组合，为什么它们没有成为主流（未完成）
+- [番外篇二：从 JS Bundle 到 Single-SPA，微前端运行时方案是怎么演进的](articles/micro-frontend/extra-02-runtime-evolution.md)
+- [番外篇三：Web Components 与服务端组合，为什么它们没有成为主流](articles/micro-frontend/extra-03-web-components-and-server-composition.md)
 - [番外篇四：企业级混合微前端改造实战——老项目、新项目、局部嵌入与 qiankun 3 试验](articles/micro-frontend/extra-04-production-hybrid-micro-frontend.md)
 - [番外篇五：iframe 微前端工程化落地——一条 postMessage 怎么撑起父子协作](articles/micro-frontend/extra-05-iframe-engineering.md)
 
@@ -60,7 +60,7 @@
 
 - [第一篇：前端工程化全景图——从构建到部署的完整链路](articles/engineering-and-testing/01-engineering-overview.md)
 - [第二篇：构建工具演进——从 Webpack 到 Vite 再到 Rspack](articles/engineering-and-testing/02-build-tools-evolution.md)
-- 第三篇：脚手架与项目模板——标准化研发的起点（未完成）
+- [第三篇：脚手架与项目模板——标准化研发的起点](articles/engineering-and-testing/03-scaffolding-and-templates.md)
 - 第四篇：Monorepo 策略——pnpm workspace 与 Turborepo 实战（未完成）
 - 第五篇：代码规范与质量门禁——ESLint、Prettier 与 Git Hooks（未完成）
 - 第六篇：CI/CD 流水线设计——从代码提交到自动上线（未完成）
