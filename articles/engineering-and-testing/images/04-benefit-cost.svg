@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <!-- 标题 -->
+  <text x="400" y="26" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">monorepo 的账：收益局部，成本全局</text>
+
+  <!-- ============ 左：收益 ============ -->
+  <rect x="36" y="54" width="352" height="252" rx="12" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1"/>
+  <text x="56" y="80" font-size="12.5" font-weight="600" fill="#27500A" text-anchor="start" dominant-baseline="central">收益：归做跨包变更的人</text>
+  <line x1="56" y1="96" x2="368" y2="96" stroke="#3B6D11" stroke-opacity="0.3" stroke-width="1"/>
+
+  <circle cx="62" cy="118" r="3" fill="#3B6D11"/>
+  <text x="76" y="118" font-size="10.5" fill="#27500A" text-anchor="start" dominant-baseline="central">原子变更 · 一次 PR 改完 app + 包</text>
+
+  <circle cx="62" cy="146" r="3" fill="#3B6D11"/>
+  <text x="76" y="146" font-size="10.5" fill="#27500A" text-anchor="start" dominant-baseline="central">单一版本 · React / TS 全仓一个版本</text>
+
+  <circle cx="62" cy="174" r="3" fill="#3B6D11"/>
+  <text x="76" y="174" font-size="10.5" fill="#27500A" text-anchor="start" dominant-baseline="central">依赖图 · 改这个包会炸谁，可计算</text>
+
+  <circle cx="62" cy="202" r="3" fill="#3B6D11"/>
+  <text x="76" y="202" font-size="10.5" fill="#27500A" text-anchor="start" dominant-baseline="central">统一工具链 · 一套 lint / test / build</text>
+
+  <line x1="56" y1="226" x2="368" y2="226" stroke="#3B6D11" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="56" y="246" font-size="10.5" fill="#3B6D11" text-anchor="start" dominant-baseline="central">覆盖：约 20% 的人 × 20% 的时间</text>
+  <text x="56" y="266" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">——收益是局部的</text>
+
+  <!-- ============ 右：成本 ============ -->
+  <rect x="412" y="54" width="352" height="252" rx="12" fill="#FCEBEB" stroke="#993C1D" stroke-width="1"/>
+  <text x="432" y="80" font-size="12.5" font-weight="600" fill="#712B13" text-anchor="start" dominant-baseline="central">成本：摊给所有人所有时间</text>
+  <line x1="432" y1="96" x2="744" y2="96" stroke="#993C1D" stroke-opacity="0.3" stroke-width="1"/>
+
+  <circle cx="438" cy="118" r="3" fill="#993C1D"/>
+  <text x="452" y="118" font-size="10.5" fill="#712B13" text-anchor="start" dominant-baseline="central">安装与构建放大 · 每人每天 3 次</text>
+
+  <circle cx="438" cy="146" r="3" fill="#993C1D"/>
+  <text x="452" y="146" font-size="10.5" fill="#712B13" text-anchor="start" dominant-baseline="central">CI 排队 · 全公司共享一条流水线</text>
+
+  <circle cx="438" cy="174" r="3" fill="#993C1D"/>
+  <text x="452" y="174" font-size="10.5" fill="#712B13" text-anchor="start" dominant-baseline="central">权限 · 谁能改哪个包，要开会定</text>
+
+  <circle cx="438" cy="202" r="3" fill="#993C1D"/>
+  <text x="452" y="202" font-size="10.5" fill="#712B13" text-anchor="start" dominant-baseline="central">边界腐化 · 没声明也能 import</text>
+
+  <line x1="432" y1="226" x2="744" y2="226" stroke="#993C1D" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="432" y="246" font-size="10.5" fill="#993C1D" text-anchor="start" dominant-baseline="central">覆盖：100% 的人 × 100% 的时间</text>
+  <text x="432" y="266" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">——成本是全局的</text>
+
+  <!-- 中间分隔 -->
+  <line x1="400" y1="62" x2="400" y2="298" stroke="#B4B2A9" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ============ 底部结论 ============ -->
+  <rect x="36" y="326" width="728" height="58" rx="10" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+  <text x="400" y="346" font-size="12" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">收益 ÷ 成本 = monorepo 的可行性</text>
+  <text x="400" y="368" font-size="10.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">工具（缓存 / affected / 边界执法）的唯一目标：把分母压到接近 0</text>
+</svg>

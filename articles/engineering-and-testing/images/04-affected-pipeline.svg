@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arrow4c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">affected 是怎么算出来的：从 git diff 到只跑没命中的任务</text>
+
+  <!-- ============ 五个阶段 ============ -->
+  <rect x="36" y="66" width="136" height="126" rx="9" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+  <circle cx="56" cy="86" r="9" fill="#5F5E5A"/>
+  <text x="56" y="86" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="72" y="86" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">git diff</text>
+  <text x="52" y="120" font-size="10" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">对比 origin/main</text>
+  <text x="52" y="140" font-size="10" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">拿到变更文件表</text>
+  <text x="52" y="168" font-size="9.5" fill="#B4B2A9" text-anchor="start" dominant-baseline="central">需要 fetch-depth: 0</text>
+
+  <line x1="174" y1="129" x2="182" y2="129" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+
+  <rect x="184" y="66" width="136" height="126" rx="9" fill="#F1EFE8" stroke="#B4B2A9" stroke-width="1"/>
+  <circle cx="204" cy="86" r="9" fill="#5F5E5A"/>
+  <text x="204" y="86" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="220" y="86" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">映射到包</text>
+  <text x="200" y="120" font-size="10" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">文件 → 所属 package</text>
+  <text x="200" y="140" font-size="10" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">得到"变更包集合"</text>
+  <text x="200" y="168" font-size="9.5" fill="#B4B2A9" text-anchor="start" dominant-baseline="central">粒度是包，不是文件</text>
+
+  <line x1="322" y1="129" x2="330" y2="129" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+
+  <rect x="332" y="66" width="136" height="126" rx="9" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <circle cx="352" cy="86" r="9" fill="#534AB7"/>
+  <text x="352" y="86" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="368" y="86" font-size="11.5" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">反向闭包</text>
+  <text x="348" y="120" font-size="10" fill="#534AB7" text-anchor="start" dominant-baseline="central">谁依赖这些包</text>
+  <text x="348" y="140" font-size="10" fill="#534AB7" text-anchor="start" dominant-baseline="central">沿包图向上扩散</text>
+  <text x="348" y="168" font-size="9.5" fill="#B4B2A9" text-anchor="start" dominant-baseline="central">只认 package.json</text>
+
+  <line x1="470" y1="129" x2="478" y2="129" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+
+  <rect x="480" y="66" width="136" height="126" rx="9" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <circle cx="500" cy="86" r="9" fill="#534AB7"/>
+  <text x="500" y="86" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="516" y="86" font-size="11.5" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">包 × 任务</text>
+  <text x="496" y="120" font-size="10" fill="#534AB7" text-anchor="start" dominant-baseline="central">读 turbo.json 的</text>
+  <text x="496" y="140" font-size="10" fill="#534AB7" text-anchor="start" dominant-baseline="central">dependsOn，拓扑排序</text>
+  <text x="496" y="168" font-size="9.5" fill="#B4B2A9" text-anchor="start" dominant-baseline="central">上游先于下游</text>
+
+  <line x1="618" y1="129" x2="626" y2="129" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+
+  <rect x="628" y="66" width="136" height="126" rx="9" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <circle cx="648" cy="86" r="9" fill="#185FA5"/>
+  <text x="648" y="86" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">5</text>
+  <text x="664" y="86" font-size="11.5" font-weight="600" fill="#0C447C" text-anchor="start" dominant-baseline="central">hash 查缓存</text>
+  <text x="644" y="120" font-size="10" fill="#185FA5" text-anchor="start" dominant-baseline="central">inputs 决定 hash</text>
+  <text x="644" y="140" font-size="10" fill="#185FA5" text-anchor="start" dominant-baseline="central">命中就整段跳过</text>
+  <text x="644" y="168" font-size="9.5" fill="#B4B2A9" text-anchor="start" dominant-baseline="central">outputs 决定能否回放</text>
+
+  <!-- 扇出到两个结果 -->
+  <path d="M696 192 V204" fill="none" stroke="#5F5E5A" stroke-width="1.2"/>
+  <path d="M218 204 H696" fill="none" stroke="#5F5E5A" stroke-width="1.2"/>
+  <line x1="218" y1="204" x2="218" y2="210" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+  <line x1="582" y1="204" x2="582" y2="210" stroke="#5F5E5A" stroke-width="1.2" marker-end="url(#arrow4c)"/>
+
+  <rect x="36" y="212" width="356" height="58" rx="8" fill="#EAF3DE" stroke="#3B6D11" stroke-width="1"/>
+  <text x="214" y="234" font-size="11" font-weight="600" fill="#27500A" text-anchor="middle" dominant-baseline="central">命中 → 直接回放产物</text>
+  <text x="214" y="254" font-size="10" fill="#3B6D11" text-anchor="middle" dominant-baseline="central">毫秒级，不启动任何进程</text>
+
+  <rect x="404" y="212" width="360" height="58" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <text x="584" y="234" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">未命中 → 执行任务</text>
+  <text x="584" y="254" font-size="10" fill="#854F0B" text-anchor="middle" dominant-baseline="central">产物写回本地 / 远程缓存</text>
+
+  <!-- 前提警告 -->
+  <rect x="36" y="290" width="728" height="62" rx="10" fill="#FCEBEB" stroke="#993C1D" stroke-width="1"/>
+  <text x="56" y="312" font-size="11" font-weight="600" fill="#712B13" text-anchor="start" dominant-baseline="central">前提：依赖图必须准确 —— turbo 只知道 package.json 里声明了什么</text>
+  <text x="56" y="334" font-size="10.5" fill="#993C1D" text-anchor="start" dominant-baseline="central">没声明的 import 不在图里 → 下游不会被构建 → 线上事故。所以边界执法是 CI 正确性的前置条件。</text>
+</svg>
