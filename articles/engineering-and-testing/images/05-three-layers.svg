@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 334" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">三层分工：Prettier 管格式，ESLint 管质量，TypeScript 管类型</text>
+
+  <!-- ============ 面板一：Prettier（蓝） ============ -->
+  <rect x="40" y="52" width="213" height="188" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <text x="146" y="72" font-size="12.5" font-weight="600" fill="#0C447C" text-anchor="middle" dominant-baseline="central">Prettier · 格式</text>
+  <line x1="56" y1="86" x2="237" y2="86" stroke="#185FA5" stroke-width="1"/>
+  <text x="56" y="106" font-size="11" font-weight="600" fill="#0C447C" text-anchor="start" dominant-baseline="central">职责：代码长什么样</text>
+  <text x="56" y="128" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">管：缩进 / 引号 / 折行 / 尾逗号</text>
+  <text x="56" y="150" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">不管：命名、结构与逻辑</text>
+  <text x="56" y="172" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">执法：编辑器保存即格式化</text>
+  <text x="56" y="194" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">CI 用 --check 只校验</text>
+  <text x="56" y="216" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">失守：评审里的风格噪音</text>
+
+  <!-- ============ 面板二：ESLint（琥珀） ============ -->
+  <rect x="293" y="52" width="213" height="188" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <text x="399" y="72" font-size="12.5" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">ESLint · 质量</text>
+  <line x1="309" y1="86" x2="490" y2="86" stroke="#854F0B" stroke-width="1"/>
+  <text x="309" y="106" font-size="11" font-weight="600" fill="#633806" text-anchor="start" dominant-baseline="central">职责：代码写法对不对</text>
+  <text x="309" y="128" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">管：未用变量 / 危险写法</text>
+  <text x="309" y="150" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">管：useEffect 依赖缺失</text>
+  <text x="309" y="172" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">不管：格式（关给 Prettier）</text>
+  <text x="309" y="194" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">执法：pre-commit + CI 阻断</text>
+  <text x="309" y="216" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">失守：低级 bug 进主干</text>
+
+  <!-- ============ 面板三：TypeScript（紫） ============ -->
+  <rect x="546" y="52" width="213" height="188" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <text x="652" y="72" font-size="12.5" font-weight="600" fill="#3C3489" text-anchor="middle" dominant-baseline="central">TypeScript · 类型</text>
+  <line x1="562" y1="86" x2="743" y2="86" stroke="#534AB7" stroke-width="1"/>
+  <text x="562" y="106" font-size="11" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">职责：契约与类型对不对</text>
+  <text x="562" y="128" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">管：类型错误 / null 逃逸</text>
+  <text x="562" y="150" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">管：接口改了调用方必红</text>
+  <text x="562" y="172" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">不管：任何风格问题</text>
+  <text x="562" y="194" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">执法：tsc --noEmit（CI 全量）</text>
+  <text x="562" y="216" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">失守：运行时 undefined</text>
+
+  <!-- ============ 结论条 ============ -->
+  <rect x="40" y="264" width="720" height="50" rx="10" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+  <text x="400" y="283" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">分工的意义：每类问题只有一个 owner、一个执法点</text>
+  <text x="400" y="303" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">评审会不再讨论风格，规则争议在配置里解决</text>
+</svg>

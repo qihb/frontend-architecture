@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arrow5w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">warning 预算是一道棘轮：允许还债，禁止新增</text>
+
+  <!-- 坐标轴 -->
+  <line x1="60" y1="290" x2="740" y2="290" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow5w)"/>
+  <line x1="60" y1="290" x2="60" y2="70" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow5w)"/>
+  <text x="66" y="60" font-size="11" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">纵轴：全仓 warning 总数</text>
+  <text x="740" y="308" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="central">横轴：时间（按迭代推进）</text>
+
+  <!-- 阶梯下降曲线：1200 → 900 → 700 → 450 → 200 → 0 -->
+  <path d="M60 90 H120 V140 H220 V173 H320 V215 H430 V257 H540 V290 H700" fill="none" stroke="#185FA5" stroke-width="1"/>
+
+  <!-- 起点说明 -->
+  <text x="132" y="106" font-size="11" fill="#854F0B" text-anchor="start" dominant-baseline="central">存量 1200 条：先冻结为 warning，再排期还债</text>
+
+  <!-- 预算节点 -->
+  <circle cx="120" cy="140" r="4" fill="#854F0B"/>
+  <text x="120" y="122" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">预算 900</text>
+  <circle cx="220" cy="173" r="4" fill="#854F0B"/>
+  <text x="220" y="155" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">700</text>
+  <circle cx="320" cy="215" r="4" fill="#854F0B"/>
+  <text x="320" y="197" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">450</text>
+  <circle cx="430" cy="257" r="4" fill="#854F0B"/>
+  <text x="430" y="239" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">200</text>
+  <circle cx="540" cy="290" r="4" fill="#854F0B"/>
+  <text x="540" y="272" font-size="11" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">0：全量 error</text>
+  <text x="700" y="250" font-size="11" fill="#0F6E56" text-anchor="end" dominant-baseline="central">预算归零 → 门禁全 error</text>
+
+  <!-- 违规新增：红色虚线上箭头 -->
+  <line x1="470" y1="257" x2="470" y2="205" stroke="#D85A30" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrow5w)"/>
+  <text x="480" y="225" font-size="11" font-weight="600" fill="#D85A30" text-anchor="start" dominant-baseline="central">新增 warning：CI 直接红</text>
+
+  <!-- 结论条 -->
+  <rect x="40" y="314" width="720" height="46" rx="10" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+  <text x="400" y="331" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">棘轮规则：预算存进 git——调低随意，调高必须评审</text>
+  <text x="400" y="349" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">CI 跑 --max-warnings=N 超预算即红；pre-commit 用 --max-warnings=0 管住增量</text>
+</svg>

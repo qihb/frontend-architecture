@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 352" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arrow5g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">同一套规则，四个拦截点：越靠左修复越便宜，越靠右越必然执行</text>
+
+  <!-- ============ 拦截点 1：IDE（蓝） ============ -->
+  <rect x="40" y="60" width="150" height="170" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <circle cx="58" cy="82" r="9" fill="#185FA5"/>
+  <text x="58" y="82" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">1</text>
+  <text x="74" y="82" font-size="11.5" font-weight="600" fill="#0C447C" text-anchor="start" dominant-baseline="central">IDE 实时</text>
+  <line x1="52" y1="98" x2="178" y2="98" stroke="#185FA5" stroke-width="1"/>
+  <text x="52" y="120" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">ESLint 实时红线</text>
+  <text x="52" y="144" font-size="11" fill="#0C447C" text-anchor="start" dominant-baseline="central">保存即格式化</text>
+  <text x="52" y="168" font-size="11" font-weight="600" fill="#0C447C" text-anchor="start" dominant-baseline="central">反馈：0 秒</text>
+  <text x="52" y="192" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">强制力：可无视</text>
+
+  <!-- ============ 拦截点 2：pre-commit（琥珀） ============ -->
+  <rect x="230" y="60" width="150" height="170" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <circle cx="248" cy="82" r="9" fill="#854F0B"/>
+  <text x="248" y="82" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">2</text>
+  <text x="264" y="82" font-size="11.5" font-weight="600" fill="#633806" text-anchor="start" dominant-baseline="central">pre-commit</text>
+  <line x1="242" y1="98" x2="368" y2="98" stroke="#854F0B" stroke-width="1"/>
+  <text x="242" y="120" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">lint-staged 查 staged</text>
+  <text x="242" y="144" font-size="11" fill="#633806" text-anchor="start" dominant-baseline="central">commitlint 查信息</text>
+  <text x="242" y="168" font-size="11" font-weight="600" fill="#633806" text-anchor="start" dominant-baseline="central">反馈：秒级</text>
+  <text x="242" y="192" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">强制力：可 --no-verify</text>
+
+  <!-- ============ 拦截点 3：pre-push / MR（紫） ============ -->
+  <rect x="420" y="60" width="150" height="170" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <circle cx="438" cy="82" r="9" fill="#534AB7"/>
+  <text x="438" y="82" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">3</text>
+  <text x="454" y="82" font-size="11.5" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">pre-push / MR</text>
+  <line x1="432" y1="98" x2="558" y2="98" stroke="#534AB7" stroke-width="1"/>
+  <text x="432" y="120" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">全量或 affected lint</text>
+  <text x="432" y="144" font-size="11" fill="#3C3489" text-anchor="start" dominant-baseline="central">eslint --cache 加速</text>
+  <text x="432" y="168" font-size="11" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">反馈：分钟级</text>
+  <text x="432" y="192" font-size="11" fill="#D85A30" text-anchor="start" dominant-baseline="central">强制力：分支保护</text>
+
+  <!-- ============ 拦截点 4：CI 门禁（绿） ============ -->
+  <rect x="610" y="60" width="150" height="170" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+  <circle cx="628" cy="82" r="9" fill="#0F6E56"/>
+  <text x="628" y="82" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle" dominant-baseline="central">4</text>
+  <text x="644" y="82" font-size="11.5" font-weight="600" fill="#085041" text-anchor="start" dominant-baseline="central">CI 门禁</text>
+  <line x1="622" y1="98" x2="748" y2="98" stroke="#0F6E56" stroke-width="1"/>
+  <text x="622" y="120" font-size="11" fill="#085041" text-anchor="start" dominant-baseline="central">与本地同一套配置</text>
+  <text x="622" y="144" font-size="11" fill="#085041" text-anchor="start" dominant-baseline="central">强制执行不可绕过</text>
+  <text x="622" y="168" font-size="11" font-weight="600" fill="#085041" text-anchor="start" dominant-baseline="central">反馈：分钟级</text>
+  <text x="622" y="192" font-size="11" fill="#085041" text-anchor="start" dominant-baseline="central">强制力：不可合并</text>
+
+  <!-- 拦截点之间连线 -->
+  <line x1="194" y1="145" x2="224" y2="145" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow5g)"/>
+  <line x1="384" y1="145" x2="414" y2="145" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow5g)"/>
+  <line x1="574" y1="145" x2="604" y2="145" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow5g)"/>
+
+  <!-- 方向标注 -->
+  <text x="40" y="254" font-size="11" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">← 反馈更快、修复更便宜</text>
+  <text x="760" y="254" font-size="11" fill="#5F5E5A" text-anchor="end" dominant-baseline="central">越接近必然执行 →</text>
+
+  <!-- 提醒条 -->
+  <rect x="40" y="276" width="720" height="56" rx="10" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+  <text x="400" y="296" font-size="11.5" font-weight="600" fill="#993C1D" text-anchor="middle" dominant-baseline="central">pre-commit 可以被 --no-verify 绕过，CI 才是唯一必然执行的拦截点</text>
+  <text x="400" y="316" font-size="11" fill="#993C1D" text-anchor="middle" dominant-baseline="central">但别因此砍掉本地门禁——反馈每前移一格，修复成本就降一个量级</text>
+</svg>
