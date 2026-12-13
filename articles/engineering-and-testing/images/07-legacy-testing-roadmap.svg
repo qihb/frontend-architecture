@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <text x="400" y="26" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">遗留项目渐进补测路线：从关键路径止血到热点清债</text>
+
+  <!-- 阶段 1（绿） -->
+  <rect x="40" y="56" width="150" height="176" rx="10" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+  <text x="115" y="78" font-size="12" font-weight="600" fill="#085041" text-anchor="middle" dominant-baseline="central">1. 关键路径止血</text>
+  <text x="115" y="98" font-size="11" fill="#085041" text-anchor="middle" dominant-baseline="central">第 1 周 · 零改造</text>
+  <line x1="54" y1="112" x2="176" y2="112" stroke="#0F6E56" stroke-width="0.5"/>
+  <text x="115" y="136" font-size="11" fill="#085041" text-anchor="middle" dominant-baseline="central">只锁 3～5 条主流程<tspan x="115" dy="16">最小 E2E 冒烟护航</tspan><tspan x="115" dy="16">先挡住 P0 白屏事故</tspan><tspan x="115" dy="16" font-weight="600">目标：发布有底线</tspan></text>
+
+  <line x1="194" y1="144" x2="224" y2="144" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- 阶段 2（紫） -->
+  <rect x="230" y="56" width="150" height="176" rx="10" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <text x="305" y="78" font-size="12" font-weight="600" fill="#3C3489" text-anchor="middle" dominant-baseline="central">2. 卡住增量代码</text>
+  <text x="305" y="98" font-size="11" fill="#3C3489" text-anchor="middle" dominant-baseline="central">第 2～4 周 · 设门禁</text>
+  <line x1="244" y1="112" x2="366" y2="112" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="305" y="136" font-size="11" fill="#3C3489" text-anchor="middle" dominant-baseline="central">新改代码自带测试<tspan x="305" dy="16">PR 卡 diff 覆盖率</tspan><tspan x="305" dy="16">存量不倒查不硬凑</tspan><tspan x="305" dy="16" font-weight="600">目标：不再欠新债</tspan></text>
+
+  <line x1="384" y1="144" x2="414" y2="144" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- 阶段 3（蓝） -->
+  <rect x="420" y="56" width="150" height="176" rx="10" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <text x="495" y="78" font-size="12" font-weight="600" fill="#0C447C" text-anchor="middle" dominant-baseline="central">3. 故障与接缝蚕食</text>
+  <text x="495" y="98" font-size="11" fill="#0C447C" text-anchor="middle" dominant-baseline="central">持续期 · 边改边补</text>
+  <line x1="434" y1="112" x2="556" y2="112" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="495" y="136" font-size="11" fill="#0C447C" text-anchor="middle" dominant-baseline="central">修故障先补失败用例<tspan x="495" dy="16">老组件抽纯函数接缝</tspan><tspan x="495" dy="16">顺手补单测与集成</tspan><tspan x="495" dy="16" font-weight="600">目标：缺陷不复发</tspan></text>
+
+  <line x1="574" y1="144" x2="604" y2="144" stroke="#5F5E5A" stroke-width="1" marker-end="url(#arrow)"/>
+
+  <!-- 阶段 4（琥珀） -->
+  <rect x="610" y="56" width="150" height="176" rx="10" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <text x="685" y="78" font-size="12" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">4. 热点模块清债</text>
+  <text x="685" y="98" font-size="11" fill="#633806" text-anchor="middle" dominant-baseline="central">季度期 · 精准投入</text>
+  <line x1="624" y1="112" x2="746" y2="112" stroke="#854F0B" stroke-width="0.5"/>
+  <text x="685" y="136" font-size="11" fill="#633806" text-anchor="middle" dominant-baseline="central">高频变更 × 高故障<tspan x="685" dy="16">按热点表逐块补测</tspan><tspan x="685" dy="16">僵尸页面直接跳过</tspan><tspan x="685" dy="16" font-weight="600">目标：棘轮稳步升</tspan></text>
+
+  <!-- 底部对比：反面陷阱 vs 右移闭环（间距 40px） -->
+  <rect x="40" y="272" width="340" height="68" rx="10" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+  <text x="210" y="290" font-size="11" font-weight="600" fill="#993C1D" text-anchor="middle" dominant-baseline="central">反面陷阱：停业务两周冲 80% 覆盖率<tspan x="210" dy="16" font-weight="400">排期遭拒，被迫写大量无断言的灌水用例</tspan><tspan x="210" dy="16" font-weight="400">重构易碎、线上照漏，团队彻底放弃测试</tspan></text>
+
+  <rect x="420" y="272" width="340" height="68" rx="10" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+  <text x="590" y="290" font-size="11" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">右移反哺左移：串联发布前后质量防线<tspan x="590" dy="16" font-weight="400" fill="#5F5E5A">发布后 5 分钟冒烟 + RUM 白屏与报错告警</tspan><tspan x="590" dy="16" font-weight="400" fill="#5F5E5A">每次线上故障转成回归用例，防线越用越稳</tspan></text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 384" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">三层缓存：越靠任务层，收益越大，正确性风险也越高</text>
+  <text x="400" y="46" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">缓存的价值看净收益：省下的时间 × 命中率 − 恢复耗时 − 维护成本</text>
+
+  <!-- 坐标说明 -->
+  <text x="588" y="66" font-size="9.5" fill="#8A8A85" text-anchor="start" dominant-baseline="central">命中一次省下的时间</text>
+  <text x="760" y="66" font-size="9.5" fill="#8A8A85" text-anchor="end" dominant-baseline="central">净收益</text>
+
+  <!-- ============ L1 ============ -->
+  <rect x="40" y="78" width="720" height="66" rx="10" fill="#FFFFFF" stroke="#E3E3DF" stroke-width="1"/>
+  <rect x="40" y="78" width="6" height="66" rx="3" fill="#185FA5"/>
+  <text x="62" y="100" font-size="12" font-weight="600" fill="#0C447C" text-anchor="start" dominant-baseline="central">L1 包缓存</text>
+  <text x="62" y="122" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">pnpm store · key = lockfile hash</text>
+  <text x="300" y="100" font-size="10.5" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">恢复 10～20 s，省 1～2 min</text>
+  <text x="300" y="122" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">锁文件变了就该失效，正确性风险低</text>
+  <rect x="588" y="105" width="160" height="12" rx="6" fill="#EFEFEC"/>
+  <rect x="588" y="105" width="52" height="12" rx="6" fill="#185FA5"/>
+
+  <!-- ============ L2 ============ -->
+  <rect x="40" y="152" width="720" height="66" rx="10" fill="#FFFFFF" stroke="#E3E3DF" stroke-width="1"/>
+  <rect x="40" y="152" width="6" height="66" rx="3" fill="#534AB7"/>
+  <text x="62" y="174" font-size="12" font-weight="600" fill="#3C3489" text-anchor="start" dominant-baseline="central">L2 任务缓存（远程）</text>
+  <text x="62" y="196" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">turbo / nx 任务输出 · key = 全部输入的 hash</text>
+  <text x="300" y="174" font-size="10.5" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">恢复 5～15 s，省 3～10 min</text>
+  <text x="300" y="196" font-size="10.5" fill="#993C1D" text-anchor="start" dominant-baseline="central">漏一个 input 就会把 A 的产物喂给 B</text>
+  <rect x="588" y="179" width="160" height="12" rx="6" fill="#EFEFEC"/>
+  <rect x="588" y="179" width="140" height="12" rx="6" fill="#534AB7"/>
+
+  <!-- ============ L3 ============ -->
+  <rect x="40" y="226" width="720" height="66" rx="10" fill="#FFFFFF" stroke="#E3E3DF" stroke-width="1"/>
+  <rect x="40" y="226" width="6" height="66" rx="3" fill="#8A8A85"/>
+  <text x="62" y="248" font-size="12" font-weight="600" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">L3 构建器缓存</text>
+  <text x="62" y="270" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">vite / webpack 文件系统缓存</text>
+  <text x="300" y="248" font-size="10.5" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">恢复 10～30 s，收益不稳定</text>
+  <text x="300" y="270" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">CI 上命中率常低于 20%，默认不开</text>
+  <rect x="588" y="253" width="160" height="12" rx="6" fill="#EFEFEC"/>
+  <rect x="588" y="253" width="26" height="12" rx="6" fill="#8A8A85"/>
+
+  <!-- 底部提醒 -->
+  <rect x="40" y="308" width="720" height="60" rx="10" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+  <text x="400" y="328" font-size="11.5" font-weight="600" fill="#993C1D" text-anchor="middle" dominant-baseline="central">缓存是“尽力而为”，制品是“契约”。不要把构建产物放缓存里传给部署</text>
+  <text x="400" y="350" font-size="11" fill="#993C1D" text-anchor="middle" dominant-baseline="central">命中率低于 50% 的远程缓存，维护与排障成本通常已经大于收益，应该重设 key 而不是加大容量</text>
+</svg>

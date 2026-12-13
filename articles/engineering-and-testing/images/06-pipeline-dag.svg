@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <defs>
+    <marker id="a06p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <!-- 标题 -->
+  <text x="400" y="24" font-size="14" font-weight="600" fill="#2C2C2A" text-anchor="middle" dominant-baseline="central">PR 快车道与 main 发布车道：并行校验，串行部署</text>
+  <text x="400" y="46" font-size="11" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">同一份代码，两条流水线，两个优化目标</text>
+
+  <!-- ================= PR 车道 ================= -->
+  <rect x="28" y="62" width="744" height="122" rx="12" fill="#F7F7F5" stroke="#E3E3DF" stroke-width="1"/>
+  <text x="44" y="82" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">PR 快车道</text>
+  <text x="128" y="82" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">目标 p95 &lt; 10 分钟 · 只跑与变更相关的内容</text>
+
+  <!-- lint -->
+  <rect x="44" y="96" width="128" height="58" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <text x="108" y="116" font-size="11.5" font-weight="600" fill="#0C447C" text-anchor="middle" dominant-baseline="central">lint + 类型</text>
+  <text x="108" y="136" font-size="10.5" fill="#0C447C" text-anchor="middle" dominant-baseline="central">40～90 s</text>
+
+  <!-- unit -->
+  <rect x="190" y="96" width="128" height="58" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <text x="254" y="116" font-size="11.5" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">单测（变更相关）</text>
+  <text x="254" y="136" font-size="10.5" fill="#633806" text-anchor="middle" dominant-baseline="central">1～3 min</text>
+
+  <!-- build -->
+  <rect x="336" y="96" width="128" height="58" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <text x="400" y="116" font-size="11.5" font-weight="600" fill="#3C3489" text-anchor="middle" dominant-baseline="central">构建</text>
+  <text x="400" y="136" font-size="10.5" fill="#3C3489" text-anchor="middle" dominant-baseline="central">2～4 min</text>
+
+  <!-- 汇聚箭头 -->
+  <line x1="468" y1="125" x2="514" y2="125" stroke="#5F5E5A" stroke-width="1" marker-end="url(#a06p)"/>
+  <text x="491" y="112" font-size="9.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">全部通过</text>
+
+  <!-- preview -->
+  <rect x="520" y="96" width="150" height="58" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+  <text x="595" y="116" font-size="11.5" font-weight="600" fill="#085041" text-anchor="middle" dominant-baseline="central">预览环境</text>
+  <text x="595" y="136" font-size="10.5" fill="#085041" text-anchor="middle" dominant-baseline="central">1～2 min · 随 PR 销毁</text>
+
+  <text x="400" y="172" font-size="10.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">三条并行起跑，任意一条红即终止；不跑全量 E2E，不展开系统矩阵</text>
+
+  <!-- ================= main 车道 ================= -->
+  <rect x="28" y="196" width="744" height="132" rx="12" fill="#F7F7F5" stroke="#E3E3DF" stroke-width="1"/>
+  <text x="44" y="216" font-size="11.5" font-weight="600" fill="#2C2C2A" text-anchor="start" dominant-baseline="central">main 发布车道</text>
+  <text x="140" y="216" font-size="10.5" fill="#5F5E5A" text-anchor="start" dominant-baseline="central">目标：可交付、可追溯、可回滚 · 全量校验</text>
+
+  <!-- verify -->
+  <rect x="44" y="230" width="118" height="64" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1"/>
+  <text x="103" y="252" font-size="11.5" font-weight="600" fill="#0C447C" text-anchor="middle" dominant-baseline="central">校验</text>
+  <text x="103" y="272" font-size="10" fill="#0C447C" text-anchor="middle" dominant-baseline="central">全量 lint / 类型 / 单测</text>
+
+  <line x1="166" y1="262" x2="182" y2="262" stroke="#5F5E5A" stroke-width="1" marker-end="url(#a06p)"/>
+
+  <!-- build -->
+  <rect x="186" y="230" width="118" height="64" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1"/>
+  <text x="245" y="252" font-size="11.5" font-weight="600" fill="#3C3489" text-anchor="middle" dominant-baseline="central">构建</text>
+  <text x="245" y="272" font-size="10" fill="#3C3489" text-anchor="middle" dominant-baseline="central">产物定型</text>
+
+  <line x1="308" y1="262" x2="324" y2="262" stroke="#5F5E5A" stroke-width="1" marker-end="url(#a06p)"/>
+
+  <!-- package -->
+  <rect x="328" y="230" width="118" height="64" rx="8" fill="#FAEEDA" stroke="#854F0B" stroke-width="1"/>
+  <text x="387" y="252" font-size="11.5" font-weight="600" fill="#633806" text-anchor="middle" dominant-baseline="central">打包</text>
+  <text x="387" y="272" font-size="10" fill="#633806" text-anchor="middle" dominant-baseline="central">tar.gz + manifest</text>
+
+  <line x1="450" y1="262" x2="466" y2="262" stroke="#5F5E5A" stroke-width="1" marker-end="url(#a06p)"/>
+
+  <!-- deploy -->
+  <rect x="470" y="230" width="118" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+  <text x="529" y="252" font-size="11.5" font-weight="600" fill="#085041" text-anchor="middle" dominant-baseline="central">部署</text>
+  <text x="529" y="272" font-size="10" fill="#085041" text-anchor="middle" dominant-baseline="central">切一次指针</text>
+  <text x="529" y="304" font-size="9.5" font-weight="600" fill="#993C1D" text-anchor="middle" dominant-baseline="central">唯一生效点</text>
+
+  <line x1="592" y1="262" x2="608" y2="262" stroke="#5F5E5A" stroke-width="1" marker-end="url(#a06p)"/>
+
+  <!-- smoke -->
+  <rect x="612" y="230" width="118" height="64" rx="8" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1"/>
+  <text x="671" y="252" font-size="11.5" font-weight="600" fill="#085041" text-anchor="middle" dominant-baseline="central">冒烟 / 灰度</text>
+  <text x="671" y="272" font-size="10" fill="#085041" text-anchor="middle" dominant-baseline="central">5% → 100%</text>
+
+  <text x="400" y="318" font-size="10.5" fill="#5F5E5A" text-anchor="middle" dominant-baseline="central">deploy 之前的任何失败，线上零变化；deploy 之后出问题，切指针即可</text>
+
+  <!-- 底部提醒 -->
+  <rect x="28" y="348" width="744" height="76" rx="10" fill="#FAECE7" stroke="#D85A30" stroke-width="1"/>
+  <text x="400" y="370" font-size="11.5" font-weight="600" fill="#993C1D" text-anchor="middle" dominant-baseline="central">关键路径是最慢的一条链：build → package → deploy → smoke</text>
+  <text x="400" y="394" font-size="11" fill="#993C1D" text-anchor="middle" dominant-baseline="central">PR 砍掉全量 E2E 与系统矩阵，main 保留全量校验与每周一次的冷缓存体检</text>
+</svg>

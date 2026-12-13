@@ -63,7 +63,7 @@
 - [第三篇：脚手架与项目模板——标准化研发的起点](articles/engineering-and-testing/03-scaffolding-and-templates.md)
 - [第四篇：Monorepo 策略——pnpm workspace 与 Turborepo 实战](articles/engineering-and-testing/04-monorepo-strategy.md)
 - 第五篇：代码规范与质量门禁——ESLint、Prettier 与 Git Hooks（未完成）
-- 第六篇：CI/CD 流水线设计——从代码提交到自动上线（未完成）
+- [第六篇：CI/CD 流水线设计——从代码提交到自动上线](articles/engineering-and-testing/06-cicd-pipeline.md)
 
 **测试篇（4 篇）**
 
