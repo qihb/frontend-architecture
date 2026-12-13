@@ -41,8 +41,10 @@ Thumbs.db
 .env.*.local
 
 # AI 工具配置
+.agents/
 .trae/
 .workbuddy-ai/
+skills-lock.json
 
 # 文档审校记录
 docs/
